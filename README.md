@@ -4,13 +4,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/O-roxinho">
+  <a href="https://github.com/emanuel-git-bot">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=720&height=45&lines=Python+%7C+Django+%7C+React+%7C+Node.js;Do+protocolo+%C3%A0+san%C3%A7%C3%A3o%3A+sistemas+legislativos+reais;Web+%E2%80%A2+Mobile+%E2%80%A2+Desktop+%E2%80%A2+Automa%C3%A7%C3%A3o;Docker+%E2%80%A2+PostgreSQL+%E2%80%A2+CI+%E2%80%A2+Deploy" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=O-roxinho&label=visitas&color=a855f7&style=for-the-badge" alt="visitas" />
+  <img src="https://komarev.com/ghpvc/?username=emanuel-git-bot&label=visitas&color=a855f7&style=for-the-badge" alt="visitas" />
   <img src="https://img.shields.io/badge/status-aberto%20a%20freelas-22c55e?style=for-the-badge" alt="aberto a freelas" />
   <img src="https://img.shields.io/badge/local-Terra%20Roxa%2FSP%20%F0%9F%87%A7%F0%9F%87%B7-4c1d95?style=for-the-badge" alt="local" />
 </p>
@@ -197,23 +197,23 @@ Projeto do Hackathon XXIII SESINFO (UNIFEB): eventos com **check-in antifraude p
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=O-roxinho&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&ring_color=a855f7&locale=pt-br" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=O-roxinho&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&locale=pt-br" alt="linguagens" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=emanuel-git-bot&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&ring_color=a855f7&locale=pt-br" alt="stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emanuel-git-bot&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&locale=pt-br" alt="linguagens" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=O-roxinho&locale=pt_BR&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=emanuel-git-bot&locale=pt_BR&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=O-roxinho&bg_color=0d1117&color=c9d1d9&line=a855f7&point=ffffff&area=true&area_color=4c1d95&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="gráfico de atividade" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=emanuel-git-bot&bg_color=0d1117&color=c9d1d9&line=a855f7&point=ffffff&area=true&area_color=4c1d95&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" alt="gráfico de atividade" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/O-roxinho/O-roxinho/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/O-roxinho/O-roxinho/output/github-snake.svg" />
-    <img alt="cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/O-roxinho/O-roxinho/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emanuel-git-bot/emanuel-git-bot/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/emanuel-git-bot/emanuel-git-bot/output/github-snake.svg" />
+    <img alt="cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/emanuel-git-bot/emanuel-git-bot/output/github-snake-dark.svg" />
   </picture>
 </p>
 
