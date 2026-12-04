@@ -30,13 +30,13 @@ Sou **desenvolvedor fullstack** e escrevo software que roda em produção, usado
 
 Na **Câmara Municipal de Terra Roxa/SP** cuido do TI e projetei, desenvolvi e mantenho o **Sistema de Tramitação Legislativa**: ele leva cada proposição do protocolo à sanção, tem assinatura eletrônica e backup fora do servidor, e conta com um portal público acessível e apps Android. Também criei o **Diário Oficial Terra Roxa**, um app desktop em React + Electron.
 
-Fora da Câmara, entrego sites e plataformas para clientes, automatizo tarefas chatas com Python e curso **Sistemas de Informação na UNIFEB** (2023–2027).
+Fora da Câmara, entrego sites e plataformas para clientes, automatizo tarefas chatas com Python e curso **Sistemas de Informação na UNIFEB** (2024–2027).
 
 ```python
 class EmanuelRoque:
     role      = "Fullstack Developer"
     location  = "Terra Roxa / SP — Brasil"
-    education = "Sistemas de Informação @ UNIFEB (2023–2027)"
+    education = "Sistemas de Informação @ UNIFEB (2024–2027)"
 
     stack = {
         "backend":  ["Python", "Django", "Django REST Framework", "Node.js", "Express"],
