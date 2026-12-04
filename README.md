@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="mailto:roqueemanuel2018@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/emanuelroque"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/emanuel-barbosa-de-amaral-roque-690813323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.99freelas.com.br"><img src="https://img.shields.io/badge/99freelas-1e88e5?style=for-the-badge&logoColor=white" alt="99freelas" /></a>
   <a href="https://www.workana.com"><img src="https://img.shields.io/badge/Workana-2c2c54?style=for-the-badge&logoColor=white" alt="Workana" /></a>
 </p>
